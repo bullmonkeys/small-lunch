@@ -28,7 +28,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/PostScore/small-lunch.git"
+    "url": "git+https://github.com/bullmonkeys/small-lunch.git"
   },
   "engines": {
     "node": ">=24"

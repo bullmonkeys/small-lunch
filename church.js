@@ -117,7 +117,7 @@
     $("cause-note").textContent = !setup.hasCause ? "Money never goes through this game." : setup.cause.url && !R.link(setup.cause.url) ? "That address doesn't look right. It should look like example.org/give." : "Shown with a code people can scan. Money never goes through this game.";
     $("phones-note").textContent = phonesReady ? (setup.phones ? (relay ? `Room ${relay.code} is still open, so phones that joined stay in.` : "A code appears on the welcome screen. People can still call out answers.") : "Nobody needs a phone or the internet.")
       : onWeb ? "Nobody needs a phone. To let phones join too, use the free " : "Nobody needs a phone or the internet. Phones can join only when you open the game with “Start church mode” in its folder.";
-    if (!phonesReady && onWeb) $("phones-note").insertAdjacentHTML("beforeend", '<a href="https://github.com/PostScore/small-lunch/releases/latest" target="_blank" rel="noopener">Windows app</a>.');
+    if (!phonesReady && onWeb) $("phones-note").insertAdjacentHTML("beforeend", '<a href="https://github.com/bullmonkeys/small-lunch/releases/latest" target="_blank" rel="noopener">Windows app</a>.');
     const typed = !themes.some((t) => t.key === setup.topic) && setup.topic.trim();
     const about = R.readTopic(setup.topic);
     const fit = about ? setup.questions.filter((id) => R.relevance(question(id), about) > 0).length : setup.questions.length;
